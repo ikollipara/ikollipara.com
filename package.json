@@ -1,0 +1,9 @@
+{
+  "devDependencies": {
+    "sass": "^1.98.0"
+  },
+  "scripts": {
+    "sass-watch": "sass -I vendor -w scss/:css/",
+    "sass-build": "sass -I vendor scss/:css/"
+  }
+}

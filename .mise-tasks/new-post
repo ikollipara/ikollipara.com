@@ -1,0 +1,6 @@
+#!/usr/bin/bash
+#MISE description="Create a new post"
+
+slug=$1
+
+touch "posts/$(date '+%Y-%m-%d')-$slug.md"
